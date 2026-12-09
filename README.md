@@ -1,11 +1,26 @@
-![Rifqi Setiawan](img/github-header-image.png)
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Muhammad%20Rifqi%20Setiawan&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineering%20%C2%B7%20Backend%20%C2%B7%20Data%20Platforms&descSize=18&descAlignY=56&animation=fadeIn" alt="Muhammad Rifqi Setiawan" width="100%" />
+</p>
 
-# Hi, I'm Rifqi 👋
+<p align="center">
+  <a href="https://portfolio.rifqisetiawan.my.id">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+agentic+AI+with+a+human+in+the+loop;Shipping+backends+in+Go%2C+Python+and+TypeScript;Designing+data+platforms+from+ingest+to+dashboard;Every+project+comes+with+a+live+demo" alt="Typing intro" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://portfolio.rifqisetiawan.my.id"><img src="https://img.shields.io/badge/Portfolio-rifqisetiawan.my.id-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.instagram.com/rifqi.setiawann/"><img src="https://img.shields.io/badge/Instagram-@rifqi.setiawann-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
+
+## 👋 About me
 
 Computer Science student at **Telkom University**, Bandung. I build **agentic AI systems**, **backend services** and **data platforms**, and I like shipping them as live demos people can actually click.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-rifqisetiawan.my.id-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.rifqisetiawan.my.id)
-[![Instagram](https://img.shields.io/badge/Instagram-@rifqi.setiawann-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rifqi.setiawann/)
+- 🤖 Building agentic AI products that keep a human in the loop for anything that matters
+- 🌱 Learning data engineering end to end: streaming, lakehouse, dbt
+- 🤝 Open to internships and collaborations in AI engineering, backend or data
 
 ## 🚀 Featured work
 
@@ -20,37 +35,53 @@ Computer Science student at **Telkom University**, Bandung. I build **agentic AI
 
 More: [Saura](https://github.com/Rifqi-Setiawan/Saura) (solar PV monitoring) · [Personal Finance Hub](https://github.com/Rifqi-Setiawan/personal-finance-hub) · [Food Inflation Lakehouse](https://github.com/Rifqi-Setiawan/food-inflation-lakehouse) · [Autonomous Video Pipeline](https://github.com/Rifqi-Setiawan/autonomous-video-pipeline)
 
-## 🛠️ Tech I use
+## 🛠️ Tech stack
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,go,dart,js,postgres&perline=8" alt="Languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=fastapi,nextjs,react,vite,tailwind,flutter,nodejs,docker&perline=8" alt="Frameworks and tools" /><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,vercel,linux&perline=8" alt="Workflow" />
+</p>
 
-**AI & agents**
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langchain&logoColor=white)
-![Whisper](https://img.shields.io/badge/Whisper-412991?logo=openai&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark" />
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt" />
+  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake" />
+  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+</p>
 
-**Backend & web**
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+## 📊 GitHub stats
 
-**Data**
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?logo=apachespark&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?logo=dbt&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?logo=snowflake&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?logo=duckdb&logoColor=black)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+<p align="center">
+  <img src="./profile-summary-card-output/transparent/0-profile-details.svg" alt="Profile details" width="96%" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/transparent/1-repos-per-language.svg" alt="Repos per language" width="47%" />
+  <img src="./profile-summary-card-output/transparent/2-most-commit-language.svg" alt="Most commit language" width="47%" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/transparent/3-stats.svg" alt="Stats" width="47%" />
+  <img src="./profile-summary-card-output/transparent/4-productive-time.svg" alt="Productive time" width="47%" />
+</p>
 
-## 🌱 Right now
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Rifqi-Setiawan&theme=github-dark-blue&hide_border=true&background=00000000" />
+    <img src="https://streak-stats.demolab.com?user=Rifqi-Setiawan&hide_border=true&background=00000000" alt="Contribution streak" />
+  </picture>
+</p>
 
-- Building agentic AI products that keep a human in the loop for anything that matters
-- Learning data engineering end to end: streaming, lakehouse, dbt
-- Open to internships and collaborations in AI engineering, backend or data
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rifqi-Setiawan/Rifqi-Setiawan/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Rifqi-Setiawan/Rifqi-Setiawan/output/github-snake.svg" alt="Snake eating my contribution graph" />
+  </picture>
+</p>
+
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" alt="" width="100%" />
+</p>
