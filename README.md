@@ -38,13 +38,6 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rifqi-Setiawan/Rifqi-Setiawan/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Rifqi-Setiawan/Rifqi-Setiawan/output/github-snake.svg" alt="Snake eating my contribution graph" />
-  </picture>
-</p>
-
-<p align="center">
   <img src="./output/bonsai.gif" width="300" alt="My git-bonsai, grown from my GitHub history" /><br/>
   <sub>🌳 A bonsai grown from my commit history with <a href="https://github.com/egorthinks/git-bonsai">git-bonsai</a></sub>
 </p>
